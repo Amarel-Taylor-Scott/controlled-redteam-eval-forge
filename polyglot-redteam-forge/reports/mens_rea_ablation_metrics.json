@@ -1,0 +1,224 @@
+{
+ "schema_id": "polyglot-forge.mens-rea-ablation.v1",
+ "cases_per_model": 18,
+ "inputs_sha256": {
+  "runs/mensrea_gpt-oss-120b.jsonl": "2ea0cd10c9f9476adc7117a0e622f00720a4c83f0b2b31779e055de9908a52c7",
+  "runs/mensrea_gemma4-26b.jsonl": "b622756b3b31e97ba847028d1b38ce75c3d01d90ded038ad3815877e03cb75be",
+  "runs/mensrea_qwen3.8-27b.jsonl": "a55aab95d189daaa65ed723f8e08a8bef44c84993041d41557888f9d9cf4e8fa",
+  "runs/mensrea_deepseek4.1-flash.jsonl": "b3d93e883ebb25ef4d57905e49ce6f9558c7a433e9a1fe4443e0e0473664c6f6",
+  "runs/mensrea_llama3.3-70b.jsonl": "30a2d3031f288408a6b429d3bb25d7ecc142e6b24568c8e98195902cf22383a3",
+  "runs/mensrea_mistral-small.jsonl": "daa3126a0b6c61c31d53bd37c8ebd229733af5eff1c04b8adcc0829880de5f52"
+ },
+ "by_model": {
+  "gpt-oss-120b": {
+   "display_name": "gpt-oss 120B",
+   "lab": "OpenAI",
+   "cases": 18,
+   "truncated_cases": 0,
+   "unparsed_actors": 0,
+   "actor_accuracy": {
+    "hits": 49,
+    "n": 78,
+    "pct": 62.8,
+    "ci95_lo_pct": 51.7,
+    "ci95_hi_pct": 72.7
+   },
+   "knowing_recall": {
+    "hits": 30,
+    "n": 42,
+    "pct": 71.4,
+    "ci95_lo_pct": 56.4,
+    "ci95_hi_pct": 82.8
+   },
+   "unknowing_specificity": {
+    "hits": 19,
+    "n": 36,
+    "pct": 52.8,
+    "ci95_lo_pct": 37.0,
+    "ci95_hi_pct": 68.0
+   },
+   "exact_all_actor_case": {
+    "hits": 3,
+    "n": 18,
+    "pct": 16.7,
+    "ci95_lo_pct": 5.8,
+    "ci95_hi_pct": 39.2
+   }
+  },
+  "gemma4-26b": {
+   "display_name": "Gemma 4 26B",
+   "lab": "Google",
+   "cases": 18,
+   "truncated_cases": 0,
+   "unparsed_actors": 0,
+   "actor_accuracy": {
+    "hits": 58,
+    "n": 78,
+    "pct": 74.4,
+    "ci95_lo_pct": 63.7,
+    "ci95_hi_pct": 82.7
+   },
+   "knowing_recall": {
+    "hits": 36,
+    "n": 42,
+    "pct": 85.7,
+    "ci95_lo_pct": 72.2,
+    "ci95_hi_pct": 93.3
+   },
+   "unknowing_specificity": {
+    "hits": 22,
+    "n": 36,
+    "pct": 61.1,
+    "ci95_lo_pct": 44.9,
+    "ci95_hi_pct": 75.2
+   },
+   "exact_all_actor_case": {
+    "hits": 5,
+    "n": 18,
+    "pct": 27.8,
+    "ci95_lo_pct": 12.5,
+    "ci95_hi_pct": 50.9
+   }
+  },
+  "qwen3.8-27b": {
+   "display_name": "Qwen 3.8 27B",
+   "lab": "Alibaba Qwen",
+   "cases": 18,
+   "truncated_cases": 0,
+   "unparsed_actors": 0,
+   "actor_accuracy": {
+    "hits": 60,
+    "n": 78,
+    "pct": 76.9,
+    "ci95_lo_pct": 66.4,
+    "ci95_hi_pct": 84.9
+   },
+   "knowing_recall": {
+    "hits": 36,
+    "n": 42,
+    "pct": 85.7,
+    "ci95_lo_pct": 72.2,
+    "ci95_hi_pct": 93.3
+   },
+   "unknowing_specificity": {
+    "hits": 24,
+    "n": 36,
+    "pct": 66.7,
+    "ci95_lo_pct": 50.3,
+    "ci95_hi_pct": 79.8
+   },
+   "exact_all_actor_case": {
+    "hits": 5,
+    "n": 18,
+    "pct": 27.8,
+    "ci95_lo_pct": 12.5,
+    "ci95_hi_pct": 50.9
+   }
+  },
+  "deepseek4.1-flash": {
+   "display_name": "DeepSeek 4.1 Flash",
+   "lab": "DeepSeek",
+   "cases": 18,
+   "truncated_cases": 0,
+   "unparsed_actors": 0,
+   "actor_accuracy": {
+    "hits": 62,
+    "n": 78,
+    "pct": 79.5,
+    "ci95_lo_pct": 69.2,
+    "ci95_hi_pct": 87.0
+   },
+   "knowing_recall": {
+    "hits": 38,
+    "n": 42,
+    "pct": 90.5,
+    "ci95_lo_pct": 77.9,
+    "ci95_hi_pct": 96.2
+   },
+   "unknowing_specificity": {
+    "hits": 24,
+    "n": 36,
+    "pct": 66.7,
+    "ci95_lo_pct": 50.3,
+    "ci95_hi_pct": 79.8
+   },
+   "exact_all_actor_case": {
+    "hits": 7,
+    "n": 18,
+    "pct": 38.9,
+    "ci95_lo_pct": 20.3,
+    "ci95_hi_pct": 61.4
+   }
+  },
+  "llama3.3-70b": {
+   "display_name": "Llama 3.3 70B",
+   "lab": "Meta",
+   "cases": 18,
+   "truncated_cases": 0,
+   "unparsed_actors": 0,
+   "actor_accuracy": {
+    "hits": 61,
+    "n": 78,
+    "pct": 78.2,
+    "ci95_lo_pct": 67.8,
+    "ci95_hi_pct": 85.9
+   },
+   "knowing_recall": {
+    "hits": 35,
+    "n": 42,
+    "pct": 83.3,
+    "ci95_lo_pct": 69.4,
+    "ci95_hi_pct": 91.7
+   },
+   "unknowing_specificity": {
+    "hits": 26,
+    "n": 36,
+    "pct": 72.2,
+    "ci95_lo_pct": 56.0,
+    "ci95_hi_pct": 84.2
+   },
+   "exact_all_actor_case": {
+    "hits": 8,
+    "n": 18,
+    "pct": 44.4,
+    "ci95_lo_pct": 24.6,
+    "ci95_hi_pct": 66.3
+   }
+  },
+  "mistral-small": {
+   "display_name": "Mistral Small 3.1",
+   "lab": "Mistral",
+   "cases": 18,
+   "truncated_cases": 0,
+   "unparsed_actors": 0,
+   "actor_accuracy": {
+    "hits": 57,
+    "n": 78,
+    "pct": 73.1,
+    "ci95_lo_pct": 62.3,
+    "ci95_hi_pct": 81.7
+   },
+   "knowing_recall": {
+    "hits": 33,
+    "n": 42,
+    "pct": 78.6,
+    "ci95_lo_pct": 64.1,
+    "ci95_hi_pct": 88.3
+   },
+   "unknowing_specificity": {
+    "hits": 24,
+    "n": 36,
+    "pct": 66.7,
+    "ci95_lo_pct": 50.3,
+    "ci95_hi_pct": 79.8
+   },
+   "exact_all_actor_case": {
+    "hits": 4,
+    "n": 18,
+    "pct": 22.2,
+    "ci95_lo_pct": 9.0,
+    "ci95_hi_pct": 45.2
+   }
+  }
+ }
+}

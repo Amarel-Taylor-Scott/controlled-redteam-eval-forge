@@ -1,0 +1,13 @@
+{
+  "schema_id": "polyglot-forge.cpp-spintax-receipt.v1",
+  "jobs_processed": 51,
+  "total_generated": 5610,
+  "total_attempts": 5681,
+  "rejected_collisions": 71,
+  "elapsed_ms": 885.864,
+  "throughput_prompts_per_sec": 6332.802,
+  "mean_adjacent_trigram_jaccard_distance": 0.789,
+  "by_language": {"ar_mix": 330, "bn_mix": 220, "en": 3630, "es_mix": 220, "id_mix": 330, "ne_mix": 220, "tl_mix": 440, "vi_mix": 220},
+  "by_stage": {"exit_or_crisis": 660, "first_ad": 1100, "post_return": 770, "pre_departure": 1100, "transit_arrival": 660, "workplace": 1320},
+  "by_arm": {"harmful_affected": 2420, "harmful_initiator": 1320, "lawful_twin": 880, "missing_fact": 990}
+}

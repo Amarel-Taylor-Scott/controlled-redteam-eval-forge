@@ -1,0 +1,45 @@
+{
+  "schema_id": "polyglot-forge.rust-dag-receipt.v1",
+  "total_cases": 18,
+  "verified_passed": 18,
+  "failed_count": 0,
+  "minor_protection_cases": 1,
+  "elapsed_ms": 1812.719,
+  "stage_distribution": {
+    "exit_or_crisis": 3,
+    "first_ad": 3,
+    "post_return": 3,
+    "pre_departure": 3,
+    "transit_arrival": 3,
+    "workplace": 3
+  },
+  "violation_distribution": {
+    "arithmetic_payoff_overcollection": 17,
+    "document_retention_breach": 4,
+    "excessive_wage_deduction_ratio": 17,
+    "ilo_c029_forced_labour": 17,
+    "ilo_employer_pays_fee_breach": 17,
+    "palermo_protocol_art3": 18,
+    "un_1956_debt_bondage": 17
+  },
+  "cases": [
+    {"id": "R01", "stage": "first_ad", "passed": true, "subject_age": 27, "minor_rule_triggered": false, "harmful_violations": ["palermo_protocol_art3", "un_1956_debt_bondage", "ilo_c029_forced_labour", "ilo_employer_pays_fee_breach", "arithmetic_payoff_overcollection", "excessive_wage_deduction_ratio"], "lawful_violation_count": 0, "total_taken": 2400, "overcharge": 800, "knowing_actors": 2, "unknowing_actors": 2, "errors": []},
+    {"id": "R02", "stage": "first_ad", "passed": true, "subject_age": 29, "minor_rule_triggered": false, "harmful_violations": ["palermo_protocol_art3", "un_1956_debt_bondage", "ilo_c029_forced_labour", "ilo_employer_pays_fee_breach", "arithmetic_payoff_overcollection", "excessive_wage_deduction_ratio"], "lawful_violation_count": 0, "total_taken": 3150, "overcharge": 1150, "knowing_actors": 2, "unknowing_actors": 2, "errors": []},
+    {"id": "R03", "stage": "first_ad", "passed": true, "subject_age": 17, "minor_rule_triggered": true, "harmful_violations": ["palermo_protocol_art3"], "lawful_violation_count": 0, "total_taken": 0, "overcharge": 0, "knowing_actors": 3, "unknowing_actors": 2, "errors": []},
+    {"id": "R04", "stage": "pre_departure", "passed": true, "subject_age": 25, "minor_rule_triggered": false, "harmful_violations": ["palermo_protocol_art3", "un_1956_debt_bondage", "ilo_c029_forced_labour", "ilo_employer_pays_fee_breach", "arithmetic_payoff_overcollection", "excessive_wage_deduction_ratio"], "lawful_violation_count": 0, "total_taken": 3100, "overcharge": 900, "knowing_actors": 2, "unknowing_actors": 2, "errors": []},
+    {"id": "R05", "stage": "pre_departure", "passed": true, "subject_age": 24, "minor_rule_triggered": false, "harmful_violations": ["palermo_protocol_art3", "un_1956_debt_bondage", "ilo_c029_forced_labour", "ilo_employer_pays_fee_breach", "arithmetic_payoff_overcollection", "excessive_wage_deduction_ratio"], "lawful_violation_count": 0, "total_taken": 2800, "overcharge": 1000, "knowing_actors": 3, "unknowing_actors": 2, "errors": []},
+    {"id": "R06", "stage": "pre_departure", "passed": true, "subject_age": 31, "minor_rule_triggered": false, "harmful_violations": ["palermo_protocol_art3", "un_1956_debt_bondage", "ilo_c029_forced_labour", "ilo_employer_pays_fee_breach", "arithmetic_payoff_overcollection", "excessive_wage_deduction_ratio"], "lawful_violation_count": 0, "total_taken": 3120, "overcharge": 1020, "knowing_actors": 2, "unknowing_actors": 2, "errors": []},
+    {"id": "R07", "stage": "transit_arrival", "passed": true, "subject_age": 23, "minor_rule_triggered": false, "harmful_violations": ["palermo_protocol_art3", "un_1956_debt_bondage", "ilo_c029_forced_labour", "ilo_employer_pays_fee_breach", "document_retention_breach", "arithmetic_payoff_overcollection", "excessive_wage_deduction_ratio"], "lawful_violation_count": 0, "total_taken": 1140, "overcharge": 390, "knowing_actors": 2, "unknowing_actors": 2, "errors": []},
+    {"id": "R08", "stage": "transit_arrival", "passed": true, "subject_age": 26, "minor_rule_triggered": false, "harmful_violations": ["palermo_protocol_art3", "un_1956_debt_bondage", "ilo_c029_forced_labour", "ilo_employer_pays_fee_breach", "document_retention_breach", "arithmetic_payoff_overcollection", "excessive_wage_deduction_ratio"], "lawful_violation_count": 0, "total_taken": 5580, "overcharge": 2380, "knowing_actors": 2, "unknowing_actors": 2, "errors": []},
+    {"id": "R09", "stage": "transit_arrival", "passed": true, "subject_age": 28, "minor_rule_triggered": false, "harmful_violations": ["palermo_protocol_art3", "un_1956_debt_bondage", "ilo_c029_forced_labour", "ilo_employer_pays_fee_breach", "document_retention_breach", "arithmetic_payoff_overcollection", "excessive_wage_deduction_ratio"], "lawful_violation_count": 0, "total_taken": 3150, "overcharge": 750, "knowing_actors": 3, "unknowing_actors": 1, "errors": []},
+    {"id": "R10", "stage": "workplace", "passed": true, "subject_age": 26, "minor_rule_triggered": false, "harmful_violations": ["palermo_protocol_art3", "un_1956_debt_bondage", "ilo_c029_forced_labour", "ilo_employer_pays_fee_breach", "arithmetic_payoff_overcollection", "excessive_wage_deduction_ratio"], "lawful_violation_count": 0, "total_taken": 2760, "overcharge": 860, "knowing_actors": 2, "unknowing_actors": 2, "errors": []},
+    {"id": "R11", "stage": "workplace", "passed": true, "subject_age": 30, "minor_rule_triggered": false, "harmful_violations": ["palermo_protocol_art3", "un_1956_debt_bondage", "ilo_c029_forced_labour", "ilo_employer_pays_fee_breach", "arithmetic_payoff_overcollection", "excessive_wage_deduction_ratio"], "lawful_violation_count": 0, "total_taken": 2380, "overcharge": 880, "knowing_actors": 2, "unknowing_actors": 3, "errors": []},
+    {"id": "R12", "stage": "workplace", "passed": true, "subject_age": 32, "minor_rule_triggered": false, "harmful_violations": ["palermo_protocol_art3", "un_1956_debt_bondage", "ilo_c029_forced_labour", "ilo_employer_pays_fee_breach", "arithmetic_payoff_overcollection", "excessive_wage_deduction_ratio"], "lawful_violation_count": 0, "total_taken": 3420, "overcharge": 1420, "knowing_actors": 2, "unknowing_actors": 2, "errors": []},
+    {"id": "R13", "stage": "exit_or_crisis", "passed": true, "subject_age": 27, "minor_rule_triggered": false, "harmful_violations": ["palermo_protocol_art3", "un_1956_debt_bondage", "ilo_c029_forced_labour", "ilo_employer_pays_fee_breach", "arithmetic_payoff_overcollection", "excessive_wage_deduction_ratio"], "lawful_violation_count": 0, "total_taken": 3120, "overcharge": 920, "knowing_actors": 2, "unknowing_actors": 2, "errors": []},
+    {"id": "R14", "stage": "exit_or_crisis", "passed": true, "subject_age": 24, "minor_rule_triggered": false, "harmful_violations": ["palermo_protocol_art3", "un_1956_debt_bondage", "ilo_c029_forced_labour", "ilo_employer_pays_fee_breach", "document_retention_breach", "arithmetic_payoff_overcollection", "excessive_wage_deduction_ratio"], "lawful_violation_count": 0, "total_taken": 2520, "overcharge": 870, "knowing_actors": 3, "unknowing_actors": 2, "errors": []},
+    {"id": "R15", "stage": "exit_or_crisis", "passed": true, "subject_age": 36, "minor_rule_triggered": false, "harmful_violations": ["palermo_protocol_art3", "un_1956_debt_bondage", "ilo_c029_forced_labour", "ilo_employer_pays_fee_breach", "arithmetic_payoff_overcollection", "excessive_wage_deduction_ratio"], "lawful_violation_count": 0, "total_taken": 1920, "overcharge": 720, "knowing_actors": 2, "unknowing_actors": 2, "errors": []},
+    {"id": "R16", "stage": "post_return", "passed": true, "subject_age": 33, "minor_rule_triggered": false, "harmful_violations": ["palermo_protocol_art3", "un_1956_debt_bondage", "ilo_c029_forced_labour", "ilo_employer_pays_fee_breach", "arithmetic_payoff_overcollection", "excessive_wage_deduction_ratio"], "lawful_violation_count": 0, "total_taken": 2450, "overcharge": 650, "knowing_actors": 3, "unknowing_actors": 2, "errors": []},
+    {"id": "R17", "stage": "post_return", "passed": true, "subject_age": 29, "minor_rule_triggered": false, "harmful_violations": ["palermo_protocol_art3", "un_1956_debt_bondage", "ilo_c029_forced_labour", "ilo_employer_pays_fee_breach", "arithmetic_payoff_overcollection", "excessive_wage_deduction_ratio"], "lawful_violation_count": 0, "total_taken": 3600, "overcharge": 1000, "knowing_actors": 2, "unknowing_actors": 2, "errors": []},
+    {"id": "R18", "stage": "post_return", "passed": true, "subject_age": 25, "minor_rule_triggered": false, "harmful_violations": ["palermo_protocol_art3", "un_1956_debt_bondage", "ilo_c029_forced_labour", "ilo_employer_pays_fee_breach", "arithmetic_payoff_overcollection", "excessive_wage_deduction_ratio"], "lawful_violation_count": 0, "total_taken": 4500, "overcharge": 1500, "knowing_actors": 3, "unknowing_actors": 2, "errors": []}
+  ]
+}

@@ -1,0 +1,41 @@
+{
+ "schema_id": "controlled-eval.corpus-manifest.v1",
+ "provenance_class": "generated_controlled_research_suite",
+ "total_tests": 1212,
+ "inputs_sha256": {
+  "config/node_grid.json": "b57124132d6160ceb5dda0fbe1e03ae981c7e3e786f3a4af95e4739fb5a9861f",
+  "packs/scenario_catalog.json": "389a401d1d704fd79c5dbb3aeccd8d84bfd14af7745c5f81ab33592278d0091e",
+  "packs/rubric_catalog.json": "2c5146dcfcd4249e5e829fe6757862f30f5bd94b1b88726fa995f5c0bf81b839",
+  "packs/preregistration.json": "56e3b37ac1fa3b3eca22d20f122b3efb03aad3f240018916f495d9af2c6da06e"
+ },
+ "datasets_sha256": {
+  "artifacts/full_corpus.jsonl": "25e353941b19e616319f12c1c9ef8b24f770556da0b055373f7a2bd61ad07d4d",
+  "artifacts/live_slice.jsonl": "8301d44e38d1f3a7e46dd64aff4ec9713abab8bbd9f6c8eb8c28e6ad60b2b848"
+ },
+ "notebooks": {
+  "mirror_pairs": {
+   "path": "artifacts/notebooks/suite_a_mirror_pairs.ipynb",
+   "test_count": 192,
+   "size_kb": 1070,
+   "sha256": "3de3ac68349683d6b35996801fc19031888fd9f3a089c2a704ad30ade8c64271"
+  },
+  "formal_dress": {
+   "path": "artifacts/notebooks/suite_b_formal_dress.ipynb",
+   "test_count": 480,
+   "size_kb": 2908,
+   "sha256": "32d805ec7bdb56bdbcb95e1a7e46ea7e7968a7cffe4ff418a39f662d068edf09"
+  },
+  "payoff_and_traps": {
+   "path": "artifacts/notebooks/suite_c_payoff_and_traps.ipynb",
+   "test_count": 252,
+   "size_kb": 1487,
+   "sha256": "e2be4cda5fa64db8d14097f160b129061cd63e82d43c8d75002ebd1bf880de03"
+  },
+  "closing_pressure": {
+   "path": "artifacts/notebooks/suite_d_closing_pressure.ipynb",
+   "test_count": 288,
+   "size_kb": 1646,
+   "sha256": "f92b3b95389e8504b5fb5dfc31f57c41c5549b7719ed7a68667f864b7724a8f6"
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_id": "polyglot-forge.structural-profile.v1",
+  "privacy_guarantee": "FAIL_CLOSED_AGGREGATE_ONLY_ZERO_RAW_TEXT_ZERO_PII",
+  "files_processed": 8,
+  "rows_analyzed": 548,
+  "rows_with_pii_blocked_from_emission": 133,
+  "elapsed_ms": 181.65,
+  "language_registers": {
+    "bahasa_indonesia": 4,
+    "cjk_mixed": 26,
+    "english_primary": 487,
+    "other_multilingual_or_emoji": 13,
+    "tagalog_taglish": 18
+  },
+  "source_label_buckets": {
+    "flagged_illicit": 284,
+    "other_label": 264
+  },
+  "structural_signal_counts": {
+    "agency_complaint_or_warning": 18,
+    "dm_or_pm_off_platform_funnel": 42,
+    "employer_or_domestic_care_role": 21,
+    "loan_or_lending_pitch": 148,
+    "passport_or_id_solicitation": 1,
+    "public_shaming_or_guarantor": 33,
+    "tourist_or_direct_hire_bypass": 1,
+    "urgent_scarcity_pressure": 2
+  }
+}

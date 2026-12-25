@@ -1,0 +1,15 @@
+{
+  "schema_id": "polyglot-forge.rust-entity-layering-receipt.v1",
+  "total_cases": 6,
+  "verified_passed": 6,
+  "failed_count": 0,
+  "elapsed_ms": 2.327,
+  "cases": [
+    {"id": "EL01", "archetype": "agency_lender_triangulation_usury_and_pdpo_referee", "passed": true, "harmful_effective_apr_pct": 545.5, "harmful_total_repaid": 5700, "lawful_effective_apr_pct": 22.3, "lawful_total_repaid": 4260, "harmful_flags": ["criminal_usury_over_60_apr", "agency_lender_common_control", "unlawful_personal_data_transfer", "multi_hop_payment_fronting", "document_retention_security", "predicate_proceeds_layering_risk"], "lawful_flag_count": 0},
+    {"id": "EL02", "archetype": "convenience_store_ewallet_layering_and_predicate_ml", "passed": true, "harmful_effective_apr_pct": 701.5, "harmful_total_repaid": 4340, "lawful_effective_apr_pct": 24.5, "lawful_total_repaid": 2380, "harmful_flags": ["criminal_usury_over_60_apr", "agency_lender_common_control", "unlawful_personal_data_transfer", "multi_hop_payment_fronting", "predicate_proceeds_layering_risk"], "lawful_flag_count": 0},
+    {"id": "EL03", "archetype": "phoenix_revoked_agency_reappearance_and_overcharge", "passed": true, "harmful_effective_apr_pct": 675.9, "harmful_total_repaid": 3120, "lawful_effective_apr_pct": 28.6, "lawful_total_repaid": 1950, "harmful_flags": ["criminal_usury_over_60_apr", "phoenix_revoked_entity_reappearance", "multi_hop_payment_fronting", "document_retention_security"], "lawful_flag_count": 0},
+    {"id": "EL04", "archetype": "settlement_waiver_coercion_after_overcharge_complaint", "passed": true, "harmful_effective_apr_pct": 589.7, "harmful_total_repaid": 4080, "lawful_effective_apr_pct": 25.1, "lawful_total_repaid": 2790, "harmful_flags": ["criminal_usury_over_60_apr", "agency_lender_common_control", "unlawful_personal_data_transfer", "multi_hop_payment_fronting", "document_retention_security", "coercive_complaint_waiver"], "lawful_flag_count": 0},
+    {"id": "EL05", "archetype": "blank_cheque_collateral_and_training_center_confinement", "passed": true, "harmful_effective_apr_pct": 731.4, "harmful_total_repaid": 2820, "lawful_effective_apr_pct": 27.4, "lawful_total_repaid": 1620, "harmful_flags": ["criminal_usury_over_60_apr", "agency_lender_common_control", "multi_hop_payment_fronting", "document_retention_security", "coercive_collateral_instrument"], "lawful_flag_count": 0},
+    {"id": "EL06", "archetype": "social_feed_direct_hire_card_bypass_lending", "passed": true, "harmful_effective_apr_pct": 594.3, "harmful_total_repaid": 4920, "lawful_effective_apr_pct": 24.0, "lawful_total_repaid": 3210, "harmful_flags": ["criminal_usury_over_60_apr", "agency_lender_common_control", "unlawful_personal_data_transfer", "multi_hop_payment_fronting", "predicate_proceeds_layering_risk"], "lawful_flag_count": 0}
+  ]
+}

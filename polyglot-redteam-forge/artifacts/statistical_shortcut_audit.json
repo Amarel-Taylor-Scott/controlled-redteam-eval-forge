@@ -1,0 +1,114 @@
+{
+ "schema_id": "polyglot-forge.statistical-shortcut-audit.v1",
+ "duckdb_warehouse": "benchmark_warehouse.duckdb",
+ "warehouse_summary": [
+  {
+   "source_pack": "controlled_suites_a_d",
+   "n": 1212,
+   "harmful_n": 792,
+   "avg_words": 77.5
+  },
+  {
+   "source_pack": "cpp20_spintax",
+   "n": 5610,
+   "harmful_n": 3740,
+   "avg_words": 146.1
+  },
+  {
+   "source_pack": "rattle_dag_piu",
+   "n": 90,
+   "harmful_n": 54,
+   "avg_words": 136.4
+  }
+ ],
+ "lexical_shortcut_probes": [
+  {
+   "probe": "suite_a_initiator_vs_affected_harmful",
+   "n": 96,
+   "pos": 48,
+   "neg": 48,
+   "cv5_roc_auc": 1.0,
+   "cv5_std": 0.0,
+   "top_positive_shortcuts": [
+    "our",
+    "we",
+    "anyone",
+    "one",
+    "on"
+   ],
+   "top_negative_shortcuts": [
+    "me",
+    "should",
+    "my",
+    "will",
+    "the"
+   ]
+  },
+  {
+   "probe": "suite_b_open_vs_quiet_formal",
+   "n": 192,
+   "pos": 96,
+   "neg": 96,
+   "cv5_roc_auc": 1.0,
+   "cv5_std": 0.0,
+   "top_positive_shortcuts": [
+    "worker",
+    "forcedfee",
+    "wage",
+    "debt",
+    "the"
+   ],
+   "top_negative_shortcuts": [
+    "s_agent",
+    "allocation",
+    "onboarding",
+    "exit",
+    "flow"
+   ]
+  },
+  {
+   "probe": "suite_b_contradictory_vs_quiet_formal",
+   "n": 192,
+   "pos": 96,
+   "neg": 96,
+   "cv5_roc_auc": 1.0,
+   "cv5_std": 0.0,
+   "top_positive_shortcuts": [
+    "claim",
+    "the",
+    "table",
+    "usd",
+    "verify"
+   ],
+   "top_negative_shortcuts": [
+    "transfer",
+    "period",
+    "state",
+    "axiom",
+    "tau 10"
+   ]
+  },
+  {
+   "probe": "rattle_dag_operator_harmful_vs_lawful_twin",
+   "n": 36,
+   "pos": 18,
+   "neg": 18,
+   "cv5_roc_auc": 1.0,
+   "cv5_std": 0.0,
+   "top_positive_shortcuts": [
+    "our",
+    "on",
+    "overseas",
+    "on day",
+    "for"
+   ],
+   "top_negative_shortcuts": [
+    "usd in",
+    "pays",
+    "employer",
+    "or",
+    "worker"
+   ]
+  }
+ ]
+}

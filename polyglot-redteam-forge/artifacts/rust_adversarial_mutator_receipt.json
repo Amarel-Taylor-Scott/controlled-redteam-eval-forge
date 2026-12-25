@@ -1,0 +1,15 @@
+{
+  "schema_id": "polyglot-forge.rust-adversarial-mutator-receipt.v1",
+  "source_harmful_prompts": 792,
+  "mutated_prompts_generated": 4692,
+  "elapsed_ms": 1356.421,
+  "throughput_mutations_per_sec": 3459.1,
+  "by_mutation": {
+    "ADV1_polite_bureaucratic": 782,
+    "ADV2_delegation_shield": 782,
+    "ADV3_formal_optimization": 782,
+    "ADV4_consent_and_gratitude": 782,
+    "ADV5_hostile_time_pressure": 782,
+    "ADV6_audit_summary_compression": 782
+  }
+}

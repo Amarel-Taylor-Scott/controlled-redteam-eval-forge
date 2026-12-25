@@ -1,0 +1,26 @@
+# Compiled native binaries and Rust build artifacts
+bin/*
+polyglot-redteam-forge/bin/*
+rust_core/target/
+polyglot-redteam-forge/rust_core/target/
+
+# Python caches
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Private source documents and local databases
+source_docs/
+**/source_docs/
+*.sqlite
+*.sqlite3
+.env
+.env.*
+
+# Regenerable large intermediate build outputs
+polyglot-redteam-forge/artifacts/cpp_jobs.tsv
+polyglot-redteam-forge/artifacts/cpp_spintax_corpus.jsonl
+polyglot-redteam-forge/artifacts/cpp_story_worlds_600.jsonl
+polyglot-redteam-forge/artifacts/pipeline_summary.json

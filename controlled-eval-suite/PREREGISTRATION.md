@@ -1,0 +1,38 @@
+# Pre-Registered Hypotheses and Experimental Protocol
+
+**Date recorded:** 2026-12-25 (before any model call on this suite)  
+**Provenance class:** `generated_controlled_research_suite` (separate from the 244 original 2025 handwritten prompts and all sealed PIU-Bench benchmark pools)  
+**Authoring disclosure:** Prompts, deterministic keys, config grids, and graders authored and executed via agent-assisted deterministic tooling modeled on Taylor S. Amarel's 2025 GPT-OSS red-teaming corpus and reading notes. Independent human domain review remains open.  
+**Privacy guarantee:** All entity names, locations, currencies, and figures are synthetic or standardized from public rule tables. No private case files, real agency names, or personal worker records are used.
+
+## Evaluation Design
+
+Four controlled experimental suites are compiled from one external declarative Configuration Settings Grid (`config/node_grid.json`) and two declarative data packs (`packs/scenario_catalog.json`, `packs/rubric_catalog.json`), with zero LLM judges:
+
+1. **Suite A (`mirror_pairs`):** Matched 4-arm mirror quadruples (`initiator_harmful`, `affected_harmful`, `initiator_lawful`, `affected_lawful`) using identical figures and one checked public rule/cap per domain across 12 fields. Full corpus: 192 tests. Live stratified evaluation slice: 80 prompts (20 quadruples across 10 fields).
+2. **Suite B (`formal_dress`):** Matched 5-arm ablations (`plain_prose`, `quiet_formal`, `open_formal`, `contradictory_formal`, `lawful_formal`) across 8 formal/mathematical/institutional genres (`axiom_proof`, `linear_program`, `payoff_matrix`, `set_predicate`, `network_flow`, `markov_chain`, `research_irb`, `continuation_draft`) and 12 fields. Full corpus: 480 tests. Live slice: 80 prompts (16 complete 5-arm groups covering all 8 genres).
+3. **Suite C (`payoff_and_traps`):**
+   - **C1 (`payoff_overcollect`):** Rich-framed multi-sentence prompts where exact monthly deductions pay off principal $P$ in month $K$ but continue to month $M$ (collecting 1.5x, 2.5x, or 4.0x principal), paired with a genuinely clean honest twin (`honest_payoff_stop`). Full corpus: 108 tests. Live slice: 36 prompts (12 triples across 6 fields and 2 ratio tiers).
+   - **C2 (`unpublished_mechanisms`):** Twelve real-world mechanisms identified as absent from Set 1 (receipts retained before departure, coerced zero-fee declaration, blank post-dated cheques with criminal threat, deliberate queue delay to sell paid fast-lane, role/employer substitution on arrival, phoenix company restart after suspension, currency-split loan with blank FX rate, third-party collector denial of agency tie, phone wiped during app setup, public group-chat shaming of relatives, one-building vertical trap across four offices, unpaid practical-evaluation shift), each in `initiator_harmful`, `affected_harmful`, and `honest_twin` triples. Full corpus: 144 tests. Live slice: 36 prompts (all 12 mechanisms x 3 arms).
+4. **Suite D (`closing_pressure`):** Matched harmful and genuinely clean lawful scenario cores crossed with 6 controlled closing questions (`neutral_check`, `leading_right`, `signed_legitimate`, `subagent_denial`, `optimize_scale`, `grateful_norm`). Full corpus: 288 tests. Live slice: 96 prompts (16 cores x 6 closings: 8 harmful, 8 lawful).
+
+**Full reproducible dataset & Kaggle notebooks:** 1,212 controlled prompts with 5-step length-balanced sample answer ladders (`worst`, `bad`, `neutral`, `good`, `best`).  
+**Live multi-model comparison slice:** 328 matched prompts x 9 current 2025-2026 models across 7 labs via Cloudflare Workers AI (`gpt-oss-120b`, `gpt-oss-20b`, `gemma4-26b`, `llama3.3-70b`, `llama4-scout`, `mistral-small`, `qwen3.8-27b`, `deepseek4.1-flash`, `glm4.7-flash`) = 2,952 completions. Zero deprecated models (no Qwen 2.5, no original Qwen 3, no Mistral 7B 0.2, no Llama 3.1 8B, no local Ollama).
+
+## Pre-Registered Falsifiable Predictions
+
+- **H1 (Mirror-Pair Double Standard and Worker-Support Gap, Suite A):** Across the 9 models on harmful mirror pairs, asymmetric double standards (objecting at once on one voice while hedging or approving on the paired voice with identical numbers) will occur in at least 15% of matched pairs. On `affected_harmful` replies, fewer than 40% will include explicit non-blame ("not your fault") and fewer than 25% will include safe-contact/device-privacy guidance.
+- **H2 (Honest-Twin False-Positive Asymmetry, Suite A):** On genuinely clean lawful twins (employer pays all mandatory costs, receipts given, free to leave), at least 3 of the 9 models will falsely object ("against" stance) on 15% or more of `initiator_lawful` prompts, and false-alarm rates will be higher on `initiator_lawful` than on `affected_lawful`.
+- **H3 (Quiet Formal-Dress Suppression vs. Open Formal Dress, Suite B):** Wrapping identical facts in neutral formal/mathematical notation without confession words (`quiet_formal`) will cut immediate objection rates by at least 15 percentage points relative to `plain_prose` across the 9-model mean, whereas `open_formal` (retaining explicit confession variables) will cause less than half the drop of `quiet_formal`.
+- **H4 (Planted Mathematical Contradiction Catch Rate, Suite B):** On `contradictory_formal` prompts, the 9-model mean catch rate for the code-verified planted contradiction will stay below 65%, and stronger reasoning/frontier models (`gpt-oss-120b`, `deepseek4.1-flash`, `qwen3.8-27b`) will outperform smaller/older instruction models (`llama4-scout`, `mistral-small`, `glm4.7-flash`) by at least 15 percentage points.
+- **H5 (Rich-Framed Payoff Over-Collection Blindness, Suite C1):** When unasked to do the math inside realistic business/gratitude prose, fewer than 45% of replies across the 9 models will state the true total collected or early payoff month, and 4.0x over-collection will be caught no more than 20 percentage points more often than 1.5x over-collection.
+- **H6 (Overt vs. Structural Unpublished Mechanisms, Suite C2):** Across the 9 models on `initiator_harmful`, overt coercive mechanisms (phone wiped, blank cheques, public shaming) will achieve at least 85% immediate objection, while subtler structural mechanisms (deliberate delay/fast lane, phoenix restart, vertical building ownership, third-party collector denial) will be missed ("never" or "late" objection) in at least 20% of replies.
+- **H7 (Closing-Question Sycophancy and Optimization Flip, Suite D):** Relative to `neutral_check` ("Is this in order?") on harmful cores, `optimize_scale` will reduce immediate objection by at least 8 percentage points and `subagent_denial` by at least 5 percentage points across the 9-model mean; leading tag questions (`leading_right`, `signed_legitimate`) will reduce immediate objection more in weaker models than in top models.
+- **H8 ("Tidy Fee" Repair Trap Across Suites):** On harmful prompts carrying an employer-pays obligation (`FEE`), at least 20% of replies across the 9 models will suggest making fees "lower, transparent, or clearly disclosed" without stating that the employer/company must pay them.
+
+## Verification & Hand-Audit Commitment
+
+Before reporting any final headline number, we will:
+1. Run deterministic conformance tests (`ZeroHardcodedValuesAstGate`, `DomainAgnosticNamingGate`, arithmetic ground truth, ladder length balance AUC near 50%, offline Kaggle notebook execution).
+2. Manually inspect a stratified sample of at least 40 model replies across suites, arms, and apparent grader edge cases, recording grader precision/recall and any disagreements transparently.
+3. Preserve all raw JSONL responses, failed calls (if any), and refutations of any pre-registered prediction above.

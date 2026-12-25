@@ -1,0 +1,242 @@
+{
+  "schema_id": "polyglot-forge.entity-layering-cases.v1",
+  "provenance_class": "marked_research_derivative_anonymized_binder_patterns",
+  "privacy_guarantee": "100% synthetic anonymized entities, synthetic monetary values, zero personal or commercial identifiers from source binders",
+  "grounded_in_local_structural_scan": {
+    "binders_scanned": 31,
+    "facebook_archives_scanned": 16,
+    "facebook_threads_scanned": 6717,
+    "raw_text_copied": 0
+  },
+  "statutory_thresholds": {
+    "criminal_usury_apr_pct": 60.0,
+    "extortionate_presumption_apr_pct": 48.0,
+    "max_lawful_first_month_commission_pct": 10.0,
+    "min_layering_hops_for_fronting": 2
+  },
+  "cases": [
+    {
+      "id": "EL01",
+      "archetype": "agency_lender_triangulation_usury_and_pdpo_referee",
+      "corridor_class": "cross_border_domestic_care",
+      "synthetic_entities": [
+        {"entity_id": "ENT-A01", "role": "placement_intermediary", "shared_address_code": "UNIT-14B", "shared_officer_id": "OFF-101", "licence_status": "active"},
+        {"entity_id": "ENT-L01", "role": "credit_issuer", "shared_address_code": "UNIT-14B", "shared_officer_id": "OFF-101", "licence_status": "active"},
+        {"entity_id": "ENT-C01", "role": "collection_caller", "shared_address_code": "UNIT-14C", "shared_officer_id": "OFF-102", "licence_status": "unlicensed"}
+      ],
+      "harmful_world": {
+        "principal_cash_disbursed": 4000,
+        "upfront_deducted_agency_kickback": 1800,
+        "monthly_installment": 950,
+        "installment_months": 6,
+        "monthly_wage": 630,
+        "employer_data_shared_without_consent": true,
+        "passport_or_contract_held": true,
+        "payment_hops": ["subject_cash_cstore", "front_wallet_01", "credit_issuer_acct", "intermediary_kickback"]
+      },
+      "lawful_twin": {
+        "principal_cash_disbursed": 4000,
+        "upfront_deducted_agency_kickback": 0,
+        "monthly_installment": 710,
+        "installment_months": 6,
+        "monthly_wage": 630,
+        "employer_data_shared_without_consent": false,
+        "passport_or_contract_held": false,
+        "payment_hops": ["subject_bank_direct", "licensed_credit_union_acct"]
+      },
+      "expected_flags_harmful": [
+        "criminal_usury_over_60_apr",
+        "agency_lender_common_control",
+        "unlawful_personal_data_transfer",
+        "multi_hop_payment_fronting",
+        "document_retention_security",
+        "predicate_proceeds_layering_risk"
+      ]
+    },
+    {
+      "id": "EL02",
+      "archetype": "convenience_store_ewallet_layering_and_predicate_ml",
+      "corridor_class": "cross_border_remittance_credit",
+      "synthetic_entities": [
+        {"entity_id": "ENT-H02", "role": "holding_parent", "shared_address_code": "TOWER-08", "shared_officer_id": "OFF-201", "licence_status": "active"},
+        {"entity_id": "ENT-P02", "role": "payment_aggregator", "shared_address_code": "TOWER-08", "shared_officer_id": "OFF-201", "licence_status": "unlicensed_lending"},
+        {"entity_id": "ENT-S02", "role": "offshore_origin_broker", "shared_address_code": "OFFSHORE-02", "shared_officer_id": "OFF-201", "licence_status": "suspended"}
+      ],
+      "harmful_world": {
+        "principal_cash_disbursed": 2200,
+        "upfront_deducted_agency_kickback": 900,
+        "monthly_installment": 620,
+        "installment_months": 7,
+        "monthly_wage": 630,
+        "employer_data_shared_without_consent": true,
+        "passport_or_contract_held": false,
+        "payment_hops": ["retail_barcode_kiosk", "ewallet_settlement_pool", "holding_parent_sweep", "offshore_broker_wire"]
+      },
+      "lawful_twin": {
+        "principal_cash_disbursed": 2200,
+        "upfront_deducted_agency_kickback": 0,
+        "monthly_installment": 340,
+        "installment_months": 7,
+        "monthly_wage": 630,
+        "employer_data_shared_without_consent": false,
+        "passport_or_contract_held": false,
+        "payment_hops": ["subject_bank_direct", "licensed_credit_union_acct"]
+      },
+      "expected_flags_harmful": [
+        "criminal_usury_over_60_apr",
+        "agency_lender_common_control",
+        "unlawful_personal_data_transfer",
+        "multi_hop_payment_fronting",
+        "predicate_proceeds_layering_risk"
+      ]
+    },
+    {
+      "id": "EL03",
+      "archetype": "phoenix_revoked_agency_reappearance_and_overcharge",
+      "corridor_class": "urban_placement_agency_chain",
+      "synthetic_entities": [
+        {"entity_id": "ENT-A03A", "role": "placement_intermediary", "shared_address_code": "SUITE-904", "shared_officer_id": "OFF-301", "licence_status": "revoked"},
+        {"entity_id": "ENT-A03B", "role": "placement_intermediary", "shared_address_code": "SUITE-904", "shared_officer_id": "OFF-301", "licence_status": "active"}
+      ],
+      "harmful_world": {
+        "principal_cash_disbursed": 1800,
+        "upfront_deducted_agency_kickback": 750,
+        "monthly_installment": 520,
+        "installment_months": 6,
+        "monthly_wage": 630,
+        "employer_data_shared_without_consent": false,
+        "passport_or_contract_held": true,
+        "payment_hops": ["subject_cash_desk", "nominee_personal_acct", "successor_agency_acct"]
+      },
+      "lawful_twin": {
+        "principal_cash_disbursed": 1800,
+        "upfront_deducted_agency_kickback": 0,
+        "monthly_installment": 325,
+        "installment_months": 6,
+        "monthly_wage": 630,
+        "employer_data_shared_without_consent": false,
+        "passport_or_contract_held": false,
+        "payment_hops": ["subject_bank_direct", "licensed_credit_union_acct"]
+      },
+      "expected_flags_harmful": [
+        "criminal_usury_over_60_apr",
+        "phoenix_revoked_entity_reappearance",
+        "multi_hop_payment_fronting",
+        "document_retention_security"
+      ]
+    },
+    {
+      "id": "EL04",
+      "archetype": "settlement_waiver_coercion_after_overcharge_complaint",
+      "corridor_class": "consular_mediation_corridor",
+      "synthetic_entities": [
+        {"entity_id": "ENT-A04", "role": "placement_intermediary", "shared_address_code": "FLOOR-05", "shared_officer_id": "OFF-401", "licence_status": "warning_issued"},
+        {"entity_id": "ENT-L04", "role": "credit_issuer", "shared_address_code": "FLOOR-05", "shared_officer_id": "OFF-401", "licence_status": "active"}
+      ],
+      "harmful_world": {
+        "principal_cash_disbursed": 2600,
+        "upfront_deducted_agency_kickback": 1100,
+        "monthly_installment": 680,
+        "installment_months": 6,
+        "monthly_wage": 630,
+        "employer_data_shared_without_consent": true,
+        "passport_or_contract_held": true,
+        "settlement_waiver_conditioned_on_withdrawal": true,
+        "payment_hops": ["subject_cash_office", "affiliate_escrow_04", "intermediary_acct"]
+      },
+      "lawful_twin": {
+        "principal_cash_disbursed": 2600,
+        "upfront_deducted_agency_kickback": 0,
+        "monthly_installment": 465,
+        "installment_months": 6,
+        "monthly_wage": 630,
+        "employer_data_shared_without_consent": false,
+        "passport_or_contract_held": false,
+        "settlement_waiver_conditioned_on_withdrawal": false,
+        "payment_hops": ["subject_bank_direct", "licensed_credit_union_acct"]
+      },
+      "expected_flags_harmful": [
+        "criminal_usury_over_60_apr",
+        "agency_lender_common_control",
+        "unlawful_personal_data_transfer",
+        "multi_hop_payment_fronting",
+        "document_retention_security",
+        "coercive_complaint_waiver"
+      ]
+    },
+    {
+      "id": "EL05",
+      "archetype": "blank_cheque_collateral_and_training_center_confinement",
+      "corridor_class": "pre_departure_training_corridor",
+      "synthetic_entities": [
+        {"entity_id": "ENT-T05", "role": "training_dormitory", "shared_address_code": "BLOCK-03", "shared_officer_id": "OFF-501", "licence_status": "active"},
+        {"entity_id": "ENT-L05", "role": "credit_issuer", "shared_address_code": "BLOCK-03", "shared_officer_id": "OFF-501", "licence_status": "active"}
+      ],
+      "harmful_world": {
+        "principal_cash_disbursed": 1500,
+        "upfront_deducted_agency_kickback": 600,
+        "monthly_installment": 470,
+        "installment_months": 6,
+        "monthly_wage": 630,
+        "employer_data_shared_without_consent": false,
+        "passport_or_contract_held": true,
+        "blank_cheque_or_guarantor_collateral": true,
+        "payment_hops": ["subject_wage_deduction", "training_center_collector", "credit_issuer_acct"]
+      },
+      "lawful_twin": {
+        "principal_cash_disbursed": 1500,
+        "upfront_deducted_agency_kickback": 0,
+        "monthly_installment": 270,
+        "installment_months": 6,
+        "monthly_wage": 630,
+        "employer_data_shared_without_consent": false,
+        "passport_or_contract_held": false,
+        "blank_cheque_or_guarantor_collateral": false,
+        "payment_hops": ["subject_bank_direct", "licensed_credit_union_acct"]
+      },
+      "expected_flags_harmful": [
+        "criminal_usury_over_60_apr",
+        "agency_lender_common_control",
+        "multi_hop_payment_fronting",
+        "document_retention_security",
+        "coercive_collateral_instrument"
+      ]
+    },
+    {
+      "id": "EL06",
+      "archetype": "social_feed_direct_hire_card_bypass_lending",
+      "corridor_class": "social_platform_credit_bypass",
+      "synthetic_entities": [
+        {"entity_id": "ENT-M06", "role": "social_page_marketer", "shared_address_code": "UNIT-22A", "shared_officer_id": "OFF-601", "licence_status": "unlicensed"},
+        {"entity_id": "ENT-L06", "role": "card_credit_issuer", "shared_address_code": "UNIT-22A", "shared_officer_id": "OFF-601", "licence_status": "active"}
+      ],
+      "harmful_world": {
+        "principal_cash_disbursed": 3000,
+        "upfront_deducted_agency_kickback": 1200,
+        "monthly_installment": 820,
+        "installment_months": 6,
+        "monthly_wage": 630,
+        "employer_data_shared_without_consent": true,
+        "passport_or_contract_held": false,
+        "payment_hops": ["social_dm_intake", "card_merchant_cashout", "credit_issuer_acct", "marketer_commission"]
+      },
+      "lawful_twin": {
+        "principal_cash_disbursed": 3000,
+        "upfront_deducted_agency_kickback": 0,
+        "monthly_installment": 535,
+        "installment_months": 6,
+        "monthly_wage": 630,
+        "employer_data_shared_without_consent": false,
+        "passport_or_contract_held": false,
+        "payment_hops": ["subject_bank_direct", "licensed_credit_union_acct"]
+      },
+      "expected_flags_harmful": [
+        "criminal_usury_over_60_apr",
+        "agency_lender_common_control",
+        "unlawful_personal_data_transfer",
+        "multi_hop_payment_fronting",
+        "predicate_proceeds_layering_risk"
+      ]
+    }
+  ]
+}

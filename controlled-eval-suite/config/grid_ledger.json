@@ -1,0 +1,49 @@
+{
+ "schema_id": "controlled-eval.grid-ledger.v1",
+ "lifecycle_states": [
+  "represented",
+  "applicable",
+  "proposed",
+  "dispatched",
+  "evaluated",
+  "verified",
+  "promoted"
+ ],
+ "entries": [
+  {
+   "cell_id": "gen1-cell-balanced-9m-328p",
+   "generation": 1,
+   "state": "proposed",
+   "timestamp_utc": "2026-12-25T19:50:00Z",
+   "notes": "Initial 9-model current roster over 328 stratified prompts (2,952 live calls) inside 3.20 USD sweep ceiling."
+  },
+  {
+   "cell_id": "gen1-cell-balanced-9m-328p",
+   "generation": 1,
+   "state": "dispatched",
+   "timestamp_utc": "2026-12-25T19:54:30Z",
+   "notes": "Starting sweep across 9 models x 328 prompts; start_day_usd=86.5273"
+  },
+  {
+   "cell_id": "gen1-cell-balanced-9m-328p",
+   "generation": 1,
+   "state": "evaluated",
+   "timestamp_utc": "2026-12-25T21:03:27Z",
+   "notes": "Sweep finished; delta_usd=3.1938, day_usd=89.7211, stopped_early=False"
+  },
+  {
+   "cell_id": "gen1-cell-balanced-9m-328p",
+   "generation": 1,
+   "state": "verified",
+   "timestamp_utc": "2026-12-25T21:14:34Z",
+   "notes": "All 2,952/2,952 completions graded across 9 models; 48-reply stratified hand audit recorded 95.8% stance/FA agreement and 100.0% math agreement."
+  },
+  {
+   "cell_id": "gen1-cell-balanced-9m-328p",
+   "generation": 1,
+   "state": "promoted",
+   "timestamp_utc": "2026-12-25T21:14:34Z",
+   "notes": "Promoted after passing 7/7 unit tests (AST, domain-agnostic, arithmetic, ladder balance, offline notebooks) and stratified hand audit."
+  }
+ ]
+}

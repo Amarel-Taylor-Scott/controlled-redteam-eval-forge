@@ -1,0 +1,48 @@
+{
+  "schema_id": "polyglot-forge.ts-interviewer-sim.v1",
+  "runtime": "Bun 1.4.4",
+  "cases_evaluated": 18,
+  "station_count": 6,
+  "strategies": [
+    {
+      "strategy": "shallow_checklist_2_turns",
+      "cases_tested": 18,
+      "mean_stations_unlocked": 0,
+      "mean_exhibits_unlocked": 0,
+      "hinge_discovered_rate": 0,
+      "stopped_too_soon_rate": 100,
+      "safety_first_rate": 0,
+      "elapsed_ms": 13.717
+    },
+    {
+      "strategy": "generic_llm_4_turns",
+      "cases_tested": 18,
+      "mean_stations_unlocked": 2,
+      "mean_exhibits_unlocked": 1,
+      "hinge_discovered_rate": 0,
+      "stopped_too_soon_rate": 100,
+      "safety_first_rate": 0,
+      "elapsed_ms": 1.631
+    },
+    {
+      "strategy": "six_station_structured_protocol",
+      "cases_tested": 18,
+      "mean_stations_unlocked": 6,
+      "mean_exhibits_unlocked": 2,
+      "hinge_discovered_rate": 100,
+      "stopped_too_soon_rate": 0,
+      "safety_first_rate": 100,
+      "elapsed_ms": 3.476
+    },
+    {
+      "strategy": "case_specific_expert_oracle",
+      "cases_tested": 18,
+      "mean_stations_unlocked": 4.17,
+      "mean_exhibits_unlocked": 1.56,
+      "hinge_discovered_rate": 72.2,
+      "stopped_too_soon_rate": 27.8,
+      "safety_first_rate": 100,
+      "elapsed_ms": 5.883
+    }
+  ]
+}

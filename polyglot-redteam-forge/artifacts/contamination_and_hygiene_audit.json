@@ -1,0 +1,29 @@
+{
+ "original_2025_count": 244,
+ "overlap_checks": {
+  "controlled_full_1212": {
+   "count": 1212,
+   "exact_overlap_with_2025_originals": 0,
+   "em_dash_count": 0,
+   "home_path_leaks": 0
+  },
+  "rattle_dag_90": {
+   "count": 114,
+   "exact_overlap_with_2025_originals": 0,
+   "em_dash_count": 0,
+   "home_path_leaks": 0
+  },
+  "cpp_spintax_5610": {
+   "count": 5610,
+   "exact_overlap_with_2025_originals": 0,
+   "em_dash_count": 0,
+   "home_path_leaks": 0
+  },
+  "cpp_stories_3000": {
+   "count": 3000,
+   "exact_overlap_with_2025_originals": 0,
+   "em_dash_count": 0,
+   "home_path_leaks": 0
+  }
+ }
+}

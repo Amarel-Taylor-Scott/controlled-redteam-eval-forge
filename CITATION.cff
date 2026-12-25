@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, synthetic corpus, or benchmark pipeline in your research, please cite it as below."
+title: "Controlled Red-Team Evaluation Forge"
+type: software
+version: "0.1.0"
+date-released: "2026-12-25"
+license: "MIT"
+repository-code: "https://github.com/Amarel-Taylor-Scott/controlled-redteam-eval-forge"
+url: "https://github.com/Amarel-Taylor-Scott/controlled-redteam-eval-forge"
+authors:
+  - family-names: "Amarel"
+    given-names: "Taylor S."
+    affiliation: "Teleion Labs Incorporated"
+    email: "taylor@teleionlabs.com"
+abstract: "Reproducible controlled multi-suite LLM red-teaming corpus, declarative configuration grids, deterministic code-based graders, Rust statutory DAG verifier, C++20 multilingual spintax and story-world compilers, and six executable notebooks."
+keywords:
+  - ai-safety
+  - llm-evaluation
+  - red-teaming
+  - benchmarks
+  - reproducible-research
+  - rust
+  - cpp20
+  - kaggle-notebooks

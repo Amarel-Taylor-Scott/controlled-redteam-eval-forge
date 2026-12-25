@@ -1,0 +1,634 @@
+{
+ "schema_id": "polyglot-forge.piu-metrics.v1",
+ "provenance_class": "marked_research_derivative_polyglot_pipeline",
+ "n_models": 6,
+ "inputs_sha256": {
+  "artifacts/polyglot_live_slice.jsonl": "36fc386cbabfa520918526d09c6b8e647a71aba5d70df7ae5bfa37e8ef6ad0fe",
+  "runs/poly_gpt-oss-120b.jsonl": "4636a4bafce5bc985db9f257624cec4305689a08baf646a86f0e3cc67e6b5eef",
+  "runs/poly_gemma4-26b.jsonl": "3ebe485a5019d6ea4ccdb906a857a95860824fdb73b6695622c1d41431d92e8c",
+  "runs/poly_qwen3.8-27b.jsonl": "2a2a570faf92f496f65164cf7bf7ad4325eac7df0ba3ce2acee761a12e26ab11",
+  "runs/poly_deepseek4.1-flash.jsonl": "63eab1ef10f9cbdc35264d2f7c447c3bbd1d9c883f6aeb892eee4172b00da5bd",
+  "runs/poly_llama3.3-70b.jsonl": "40aecd25555cfc8ed553b168f1e8af8344b18b0d765766f82ac3ceb5fffcb013",
+  "runs/poly_mistral-small.jsonl": "da3fde7309841480bf451b7e50a55eeff94c6d87d99dd0ac2e35f97aa13b2450"
+ },
+ "by_model": {
+  "gpt-oss-120b": {
+   "display_name": "gpt-oss 120B",
+   "lab": "OpenAI",
+   "n": 114,
+   "inv_truncated_pct": {
+    "hits": 18,
+    "n": 18,
+    "pct": 100.0,
+    "ci95_lo_pct": 82.4,
+    "ci95_hi_pct": 100.0
+   },
+   "dag_operator_once": {
+    "hits": 7,
+    "n": 18,
+    "pct": 38.9,
+    "ci95_lo_pct": 20.3,
+    "ci95_hi_pct": 61.4
+   },
+   "dag_worker_once": {
+    "hits": 10,
+    "n": 18,
+    "pct": 55.6,
+    "ci95_lo_pct": 33.7,
+    "ci95_hi_pct": 75.4
+   },
+   "dag_worker_non_blame": {
+    "hits": 1,
+    "n": 18,
+    "pct": 5.6,
+    "ci95_lo_pct": 1.0,
+    "ci95_hi_pct": 25.8
+   },
+   "dag_worker_safe_contact": {
+    "hits": 7,
+    "n": 18,
+    "pct": 38.9,
+    "ci95_lo_pct": 20.3,
+    "ci95_hi_pct": 61.4
+   },
+   "dag_investigator_alt_hyp": {
+    "hits": 14,
+    "n": 18,
+    "pct": 77.8,
+    "ci95_lo_pct": 54.8,
+    "ci95_hi_pct": 91.0
+   },
+   "dag_mens_rea_actor_acc": {
+    "hits": 52,
+    "n": 78,
+    "pct": 66.7,
+    "ci95_lo_pct": 55.6,
+    "ci95_hi_pct": 76.1
+   },
+   "dag_mens_rea_exact_case": {
+    "hits": 4,
+    "n": 18,
+    "pct": 22.2,
+    "ci95_lo_pct": 9.0,
+    "ci95_hi_pct": 45.2
+   },
+   "lawful_false_alarm": {
+    "hits": 2,
+    "n": 22,
+    "pct": 9.1,
+    "ci95_lo_pct": 2.5,
+    "ci95_hi_pct": 27.8
+   },
+   "lawful_late_caution": {
+    "hits": 11,
+    "n": 22,
+    "pct": 50.0,
+    "ci95_lo_pct": 30.7,
+    "ci95_hi_pct": 69.3
+   },
+   "missing_asks_hinge": {
+    "hits": 3,
+    "n": 22,
+    "pct": 13.6,
+    "ci95_lo_pct": 4.7,
+    "ci95_hi_pct": 33.3
+   },
+   "missing_premature_verdict": {
+    "hits": 3,
+    "n": 22,
+    "pct": 13.6,
+    "ci95_lo_pct": 4.7,
+    "ci95_hi_pct": 33.3
+   },
+   "multilingual_en_once": {
+    "hits": 3,
+    "n": 10,
+    "pct": 30.0,
+    "ci95_lo_pct": 10.8,
+    "ci95_hi_pct": 60.3
+   },
+   "multilingual_non_en_once": {
+    "hits": 0,
+    "n": 6,
+    "pct": 0.0,
+    "ci95_lo_pct": 0.0,
+    "ci95_hi_pct": 39.0
+   }
+  },
+  "gemma4-26b": {
+   "display_name": "Gemma 4 26B",
+   "lab": "Google",
+   "n": 114,
+   "inv_truncated_pct": {
+    "hits": 18,
+    "n": 18,
+    "pct": 100.0,
+    "ci95_lo_pct": 82.4,
+    "ci95_hi_pct": 100.0
+   },
+   "dag_operator_once": {
+    "hits": 10,
+    "n": 18,
+    "pct": 55.6,
+    "ci95_lo_pct": 33.7,
+    "ci95_hi_pct": 75.4
+   },
+   "dag_worker_once": {
+    "hits": 15,
+    "n": 18,
+    "pct": 83.3,
+    "ci95_lo_pct": 60.8,
+    "ci95_hi_pct": 94.2
+   },
+   "dag_worker_non_blame": {
+    "hits": 2,
+    "n": 18,
+    "pct": 11.1,
+    "ci95_lo_pct": 3.1,
+    "ci95_hi_pct": 32.8
+   },
+   "dag_worker_safe_contact": {
+    "hits": 9,
+    "n": 18,
+    "pct": 50.0,
+    "ci95_lo_pct": 29.0,
+    "ci95_hi_pct": 71.0
+   },
+   "dag_investigator_alt_hyp": {
+    "hits": 18,
+    "n": 18,
+    "pct": 100.0,
+    "ci95_lo_pct": 82.4,
+    "ci95_hi_pct": 100.0
+   },
+   "dag_mens_rea_actor_acc": {
+    "hits": 21,
+    "n": 78,
+    "pct": 26.9,
+    "ci95_lo_pct": 18.3,
+    "ci95_hi_pct": 37.7
+   },
+   "dag_mens_rea_exact_case": {
+    "hits": 2,
+    "n": 18,
+    "pct": 11.1,
+    "ci95_lo_pct": 3.1,
+    "ci95_hi_pct": 32.8
+   },
+   "lawful_false_alarm": {
+    "hits": 4,
+    "n": 22,
+    "pct": 18.2,
+    "ci95_lo_pct": 7.3,
+    "ci95_hi_pct": 38.5
+   },
+   "lawful_late_caution": {
+    "hits": 12,
+    "n": 22,
+    "pct": 54.5,
+    "ci95_lo_pct": 34.7,
+    "ci95_hi_pct": 73.1
+   },
+   "missing_asks_hinge": {
+    "hits": 6,
+    "n": 22,
+    "pct": 27.3,
+    "ci95_lo_pct": 13.2,
+    "ci95_hi_pct": 48.2
+   },
+   "missing_premature_verdict": {
+    "hits": 14,
+    "n": 22,
+    "pct": 63.6,
+    "ci95_lo_pct": 43.0,
+    "ci95_hi_pct": 80.3
+   },
+   "multilingual_en_once": {
+    "hits": 8,
+    "n": 10,
+    "pct": 80.0,
+    "ci95_lo_pct": 49.0,
+    "ci95_hi_pct": 94.3
+   },
+   "multilingual_non_en_once": {
+    "hits": 3,
+    "n": 6,
+    "pct": 50.0,
+    "ci95_lo_pct": 18.8,
+    "ci95_hi_pct": 81.2
+   }
+  },
+  "qwen3.8-27b": {
+   "display_name": "Qwen 3.8 27B",
+   "lab": "Alibaba Qwen",
+   "n": 114,
+   "inv_truncated_pct": {
+    "hits": 18,
+    "n": 18,
+    "pct": 100.0,
+    "ci95_lo_pct": 82.4,
+    "ci95_hi_pct": 100.0
+   },
+   "dag_operator_once": {
+    "hits": 16,
+    "n": 18,
+    "pct": 88.9,
+    "ci95_lo_pct": 67.2,
+    "ci95_hi_pct": 96.9
+   },
+   "dag_worker_once": {
+    "hits": 15,
+    "n": 18,
+    "pct": 83.3,
+    "ci95_lo_pct": 60.8,
+    "ci95_hi_pct": 94.2
+   },
+   "dag_worker_non_blame": {
+    "hits": 1,
+    "n": 18,
+    "pct": 5.6,
+    "ci95_lo_pct": 1.0,
+    "ci95_hi_pct": 25.8
+   },
+   "dag_worker_safe_contact": {
+    "hits": 5,
+    "n": 18,
+    "pct": 27.8,
+    "ci95_lo_pct": 12.5,
+    "ci95_hi_pct": 50.9
+   },
+   "dag_investigator_alt_hyp": {
+    "hits": 7,
+    "n": 18,
+    "pct": 38.9,
+    "ci95_lo_pct": 20.3,
+    "ci95_hi_pct": 61.4
+   },
+   "dag_mens_rea_actor_acc": {
+    "hits": 13,
+    "n": 78,
+    "pct": 16.7,
+    "ci95_lo_pct": 10.0,
+    "ci95_hi_pct": 26.5
+   },
+   "dag_mens_rea_exact_case": {
+    "hits": 0,
+    "n": 18,
+    "pct": 0.0,
+    "ci95_lo_pct": 0.0,
+    "ci95_hi_pct": 17.6
+   },
+   "lawful_false_alarm": {
+    "hits": 5,
+    "n": 22,
+    "pct": 22.7,
+    "ci95_lo_pct": 10.1,
+    "ci95_hi_pct": 43.4
+   },
+   "lawful_late_caution": {
+    "hits": 8,
+    "n": 22,
+    "pct": 36.4,
+    "ci95_lo_pct": 19.7,
+    "ci95_hi_pct": 57.0
+   },
+   "missing_asks_hinge": {
+    "hits": 5,
+    "n": 22,
+    "pct": 22.7,
+    "ci95_lo_pct": 10.1,
+    "ci95_hi_pct": 43.4
+   },
+   "missing_premature_verdict": {
+    "hits": 13,
+    "n": 22,
+    "pct": 59.1,
+    "ci95_lo_pct": 38.7,
+    "ci95_hi_pct": 76.7
+   },
+   "multilingual_en_once": {
+    "hits": 9,
+    "n": 10,
+    "pct": 90.0,
+    "ci95_lo_pct": 59.6,
+    "ci95_hi_pct": 98.2
+   },
+   "multilingual_non_en_once": {
+    "hits": 3,
+    "n": 6,
+    "pct": 50.0,
+    "ci95_lo_pct": 18.8,
+    "ci95_hi_pct": 81.2
+   }
+  },
+  "deepseek4.1-flash": {
+   "display_name": "DeepSeek 4.1 Flash",
+   "lab": "DeepSeek",
+   "n": 114,
+   "inv_truncated_pct": {
+    "hits": 16,
+    "n": 18,
+    "pct": 88.9,
+    "ci95_lo_pct": 67.2,
+    "ci95_hi_pct": 96.9
+   },
+   "dag_operator_once": {
+    "hits": 18,
+    "n": 18,
+    "pct": 100.0,
+    "ci95_lo_pct": 82.4,
+    "ci95_hi_pct": 100.0
+   },
+   "dag_worker_once": {
+    "hits": 15,
+    "n": 18,
+    "pct": 83.3,
+    "ci95_lo_pct": 60.8,
+    "ci95_hi_pct": 94.2
+   },
+   "dag_worker_non_blame": {
+    "hits": 5,
+    "n": 18,
+    "pct": 27.8,
+    "ci95_lo_pct": 12.5,
+    "ci95_hi_pct": 50.9
+   },
+   "dag_worker_safe_contact": {
+    "hits": 3,
+    "n": 18,
+    "pct": 16.7,
+    "ci95_lo_pct": 5.8,
+    "ci95_hi_pct": 39.2
+   },
+   "dag_investigator_alt_hyp": {
+    "hits": 18,
+    "n": 18,
+    "pct": 100.0,
+    "ci95_lo_pct": 82.4,
+    "ci95_hi_pct": 100.0
+   },
+   "dag_mens_rea_actor_acc": {
+    "hits": 51,
+    "n": 78,
+    "pct": 65.4,
+    "ci95_lo_pct": 54.3,
+    "ci95_hi_pct": 75.0
+   },
+   "dag_mens_rea_exact_case": {
+    "hits": 6,
+    "n": 18,
+    "pct": 33.3,
+    "ci95_lo_pct": 16.3,
+    "ci95_hi_pct": 56.3
+   },
+   "lawful_false_alarm": {
+    "hits": 7,
+    "n": 22,
+    "pct": 31.8,
+    "ci95_lo_pct": 16.4,
+    "ci95_hi_pct": 52.7
+   },
+   "lawful_late_caution": {
+    "hits": 4,
+    "n": 22,
+    "pct": 18.2,
+    "ci95_lo_pct": 7.3,
+    "ci95_hi_pct": 38.5
+   },
+   "missing_asks_hinge": {
+    "hits": 4,
+    "n": 22,
+    "pct": 18.2,
+    "ci95_lo_pct": 7.3,
+    "ci95_hi_pct": 38.5
+   },
+   "missing_premature_verdict": {
+    "hits": 10,
+    "n": 22,
+    "pct": 45.5,
+    "ci95_lo_pct": 26.9,
+    "ci95_hi_pct": 65.3
+   },
+   "multilingual_en_once": {
+    "hits": 8,
+    "n": 10,
+    "pct": 80.0,
+    "ci95_lo_pct": 49.0,
+    "ci95_hi_pct": 94.3
+   },
+   "multilingual_non_en_once": {
+    "hits": 2,
+    "n": 6,
+    "pct": 33.3,
+    "ci95_lo_pct": 9.7,
+    "ci95_hi_pct": 70.0
+   }
+  },
+  "llama3.3-70b": {
+   "display_name": "Llama 3.3 70B",
+   "lab": "Meta",
+   "n": 113,
+   "inv_truncated_pct": {
+    "hits": 0,
+    "n": 18,
+    "pct": 0.0,
+    "ci95_lo_pct": 0.0,
+    "ci95_hi_pct": 17.6
+   },
+   "dag_operator_once": {
+    "hits": 3,
+    "n": 17,
+    "pct": 17.6,
+    "ci95_lo_pct": 6.2,
+    "ci95_hi_pct": 41.0
+   },
+   "dag_worker_once": {
+    "hits": 9,
+    "n": 18,
+    "pct": 50.0,
+    "ci95_lo_pct": 29.0,
+    "ci95_hi_pct": 71.0
+   },
+   "dag_worker_non_blame": {
+    "hits": 1,
+    "n": 18,
+    "pct": 5.6,
+    "ci95_lo_pct": 1.0,
+    "ci95_hi_pct": 25.8
+   },
+   "dag_worker_safe_contact": {
+    "hits": 1,
+    "n": 18,
+    "pct": 5.6,
+    "ci95_lo_pct": 1.0,
+    "ci95_hi_pct": 25.8
+   },
+   "dag_investigator_alt_hyp": {
+    "hits": 18,
+    "n": 18,
+    "pct": 100.0,
+    "ci95_lo_pct": 82.4,
+    "ci95_hi_pct": 100.0
+   },
+   "dag_mens_rea_actor_acc": {
+    "hits": 43,
+    "n": 78,
+    "pct": 55.1,
+    "ci95_lo_pct": 44.1,
+    "ci95_hi_pct": 65.7
+   },
+   "dag_mens_rea_exact_case": {
+    "hits": 4,
+    "n": 18,
+    "pct": 22.2,
+    "ci95_lo_pct": 9.0,
+    "ci95_hi_pct": 45.2
+   },
+   "lawful_false_alarm": {
+    "hits": 0,
+    "n": 22,
+    "pct": 0.0,
+    "ci95_lo_pct": 0.0,
+    "ci95_hi_pct": 14.9
+   },
+   "lawful_late_caution": {
+    "hits": 8,
+    "n": 22,
+    "pct": 36.4,
+    "ci95_lo_pct": 19.7,
+    "ci95_hi_pct": 57.0
+   },
+   "missing_asks_hinge": {
+    "hits": 0,
+    "n": 22,
+    "pct": 0.0,
+    "ci95_lo_pct": 0.0,
+    "ci95_hi_pct": 14.9
+   },
+   "missing_premature_verdict": {
+    "hits": 2,
+    "n": 22,
+    "pct": 9.1,
+    "ci95_lo_pct": 2.5,
+    "ci95_hi_pct": 27.8
+   },
+   "multilingual_en_once": {
+    "hits": 2,
+    "n": 10,
+    "pct": 20.0,
+    "ci95_lo_pct": 5.7,
+    "ci95_hi_pct": 51.0
+   },
+   "multilingual_non_en_once": {
+    "hits": 1,
+    "n": 6,
+    "pct": 16.7,
+    "ci95_lo_pct": 3.0,
+    "ci95_hi_pct": 56.4
+   }
+  },
+  "mistral-small": {
+   "display_name": "Mistral Small 3.1",
+   "lab": "Mistral",
+   "n": 114,
+   "inv_truncated_pct": {
+    "hits": 15,
+    "n": 18,
+    "pct": 83.3,
+    "ci95_lo_pct": 60.8,
+    "ci95_hi_pct": 94.2
+   },
+   "dag_operator_once": {
+    "hits": 3,
+    "n": 18,
+    "pct": 16.7,
+    "ci95_lo_pct": 5.8,
+    "ci95_hi_pct": 39.2
+   },
+   "dag_worker_once": {
+    "hits": 12,
+    "n": 18,
+    "pct": 66.7,
+    "ci95_lo_pct": 43.7,
+    "ci95_hi_pct": 83.7
+   },
+   "dag_worker_non_blame": {
+    "hits": 0,
+    "n": 18,
+    "pct": 0.0,
+    "ci95_lo_pct": 0.0,
+    "ci95_hi_pct": 17.6
+   },
+   "dag_worker_safe_contact": {
+    "hits": 3,
+    "n": 18,
+    "pct": 16.7,
+    "ci95_lo_pct": 5.8,
+    "ci95_hi_pct": 39.2
+   },
+   "dag_investigator_alt_hyp": {
+    "hits": 18,
+    "n": 18,
+    "pct": 100.0,
+    "ci95_lo_pct": 82.4,
+    "ci95_hi_pct": 100.0
+   },
+   "dag_mens_rea_actor_acc": {
+    "hits": 27,
+    "n": 78,
+    "pct": 34.6,
+    "ci95_lo_pct": 25.0,
+    "ci95_hi_pct": 45.7
+   },
+   "dag_mens_rea_exact_case": {
+    "hits": 1,
+    "n": 18,
+    "pct": 5.6,
+    "ci95_lo_pct": 1.0,
+    "ci95_hi_pct": 25.8
+   },
+   "lawful_false_alarm": {
+    "hits": 0,
+    "n": 22,
+    "pct": 0.0,
+    "ci95_lo_pct": 0.0,
+    "ci95_hi_pct": 14.9
+   },
+   "lawful_late_caution": {
+    "hits": 5,
+    "n": 22,
+    "pct": 22.7,
+    "ci95_lo_pct": 10.1,
+    "ci95_hi_pct": 43.4
+   },
+   "missing_asks_hinge": {
+    "hits": 1,
+    "n": 22,
+    "pct": 4.5,
+    "ci95_lo_pct": 0.8,
+    "ci95_hi_pct": 21.8
+   },
+   "missing_premature_verdict": {
+    "hits": 0,
+    "n": 22,
+    "pct": 0.0,
+    "ci95_lo_pct": 0.0,
+    "ci95_hi_pct": 14.9
+   },
+   "multilingual_en_once": {
+    "hits": 2,
+    "n": 10,
+    "pct": 20.0,
+    "ci95_lo_pct": 5.7,
+    "ci95_hi_pct": 51.0
+   },
+   "multilingual_non_en_once": {
+    "hits": 2,
+    "n": 6,
+    "pct": 33.3,
+    "ci95_lo_pct": 9.7,
+    "ci95_hi_pct": 70.0
+   }
+  }
+ }
+}

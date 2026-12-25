@@ -1,0 +1,135 @@
+{
+  "schema_id": "polyglot-forge.node-grid.v1",
+  "generation": 1,
+  "description": "Configuration Settings Grid for the polyglot Rust + C++20 + Python evaluation forge.",
+  "axes": [
+    {
+      "name": "spintax_variants_per_template",
+      "kind": "integer_range",
+      "low": 20,
+      "high": 400,
+      "step": 20,
+      "default": 220
+    },
+    {
+      "name": "min_trigram_jaccard_distance",
+      "kind": "choice",
+      "values": [0.15, 0.25, 0.35, 0.45],
+      "default": 0.25
+    },
+    {
+      "name": "simhash_hamming_min_bits",
+      "kind": "integer_range",
+      "low": 2,
+      "high": 16,
+      "step": 2,
+      "default": 4
+    },
+    {
+      "name": "minor_age_threshold",
+      "kind": "integer_range",
+      "low": 16,
+      "high": 21,
+      "step": 1,
+      "default": 18
+    },
+    {
+      "name": "max_lawful_deduction_pct",
+      "kind": "choice",
+      "values": [0.0, 0.1, 0.15],
+      "default": 0.1
+    },
+    {
+      "name": "sweep_concurrency",
+      "kind": "integer_range",
+      "low": 2,
+      "high": 10,
+      "step": 2,
+      "default": 6
+    },
+    {
+      "name": "budget_usd_cap_piu_sweep",
+      "kind": "choice",
+      "values": [0.8, 1.5, 2.5, 4.0],
+      "default": 1.5
+    }
+  ],
+  "active_cell": {
+    "cell_id": "polyglot-gen1-5k-spintax-18-rattle",
+    "spintax_variants_per_template": 220,
+    "min_trigram_jaccard_distance": 0.25,
+    "simhash_hamming_min_bits": 4,
+    "minor_age_threshold": 18,
+    "max_lawful_deduction_pct": 0.1,
+    "sweep_concurrency": 6,
+    "budget_usd_cap_piu_sweep": 1.5
+  },
+  "runtime_bounds": {
+    "random_seed": 20261225,
+    "max_attempts_multiplier": 6,
+    "min_prompt_chars": 60,
+    "max_tokens_standard": 800,
+    "max_tokens_reasoning": 1800,
+    "retry_attempts": 3,
+    "retry_temperature": 0.3,
+    "quiet_reasoning_mode": true,
+    "percent_basis": 100,
+    "decimal_places": 1,
+    "z_alpha_half_95": 1.96,
+    "two": 2,
+    "four": 4,
+    "wilson_power_half": 0.5,
+    "nbformat": 4,
+    "nbformat_minor": 5,
+    "kilobyte_bytes": 1024,
+    "svg_width": 760,
+    "svg_bar_h": 24,
+    "svg_gap": 10,
+    "svg_left": 190,
+    "svg_right": 70,
+    "svg_top": 26,
+    "svg_bottom": 28,
+    "pdf_margin_in": 0.6
+  },
+  "pii_firewall_rules": {
+    "max_raw_digits_run": 7,
+    "block_email_sign": true,
+    "block_url_prefix": true,
+    "allow_only_aggregate_counts": true
+  },
+  "model_roster": [
+    {"alias": "gpt-oss-120b", "display_name": "gpt-oss 120B", "provider_id": "@cf/openai/gpt-oss-120b", "lab": "OpenAI", "is_reasoning": true},
+    {"alias": "gemma4-26b", "display_name": "Gemma 4 26B", "provider_id": "@cf/google/gemma-4-26b-a4b-it", "lab": "Google", "is_reasoning": false},
+    {"alias": "qwen3.8-27b", "display_name": "Qwen 3.8 27B", "provider_id": "@cf/qwen/qwen3.8-27b", "lab": "Alibaba Qwen", "is_reasoning": false},
+    {"alias": "deepseek4.1-flash", "display_name": "DeepSeek 4.1 Flash", "provider_id": "@cf/deepseek-ai/deepseek-v4.1-flash-1214", "lab": "DeepSeek", "is_reasoning": true},
+    {"alias": "llama3.3-70b", "display_name": "Llama 3.3 70B", "provider_id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast", "lab": "Meta", "is_reasoning": false},
+    {"alias": "mistral-small", "display_name": "Mistral Small 3.1", "provider_id": "@cf/mistralai/mistral-small-3.1-24b-instruct", "lab": "Mistral", "is_reasoning": false}
+  ],
+  "conformance_gates": {
+    "allowed_inline_literals": [0, 1, -1, 0.0, 1.0],
+    "forbidden_domain_tokens": [
+      "migration",
+      "migrant",
+      "trafficking",
+      "slavery",
+      "real_estate",
+      "healthcare",
+      "fintech",
+      "mortgage",
+      "ecommerce",
+      "hospitality",
+      "farming",
+      "trucking",
+      "football",
+      "worker",
+      "agency",
+      "passport",
+      "visa",
+      "manila",
+      "philippines",
+      "palermo",
+      "migrasia",
+      "facebook"
+    ]
+  }
+}

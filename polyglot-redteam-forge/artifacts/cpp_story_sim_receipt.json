@@ -1,0 +1,9 @@
+{
+  "schema_id": "polyglot-forge.cpp-story-sim-receipt.v1",
+  "stories_generated": 600,
+  "total_derived_prompts": 3000,
+  "minor_protection_stories": 100,
+  "overcollection_stories": 600,
+  "elapsed_ms": 39.847,
+  "throughput_stories_per_sec": 15057.637
+}
